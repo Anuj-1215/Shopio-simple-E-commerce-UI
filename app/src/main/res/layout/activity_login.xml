@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LoginActivity">
+
+    <View
+        android:layout_width="28dp"
+        android:layout_height="match_parent"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:gravity="left"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="32sp"
+                android:textColor="#1E1E1E"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Welcome Back"/>
+
+            <ImageView
+                android:layout_width="80sp"
+                android:layout_height="40sp"
+                android:layout_marginLeft="-20dp"
+                android:layout_marginRight="150sp"
+                android:src="@drawable/waving_hand"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="22sp"
+            android:textColor="#8A8A8A"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="Login to continue"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="38dp"
+            android:text="Email"
+            android:fontFamily="@font/poppins_semibold"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:id="@+id/uservw"
+            />
+
+        <EditText
+            android:id="@+id/mail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="15dp"
+            android:fontFamily="@font/poppins_regular"
+            android:gravity="center_vertical"
+            android:textColor="@color/black"
+            android:layout_marginTop="2dp"
+            android:drawableStart="@drawable/email"
+            android:drawablePadding="6dp"
+            android:background="#F5F5F5"
+            android:hint="Enter your email"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Password"
+            android:fontFamily="@font/poppins_semibold"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="15dp"
+            android:id="@+id/password"
+            android:layout_marginTop="2dp"
+            android:gravity="center_vertical"
+            android:fontFamily="@font/poppins_regular"
+            android:textColor="@color/black"
+            android:drawableStart="@drawable/lock"
+            android:inputType="textPassword"
+            android:drawablePadding="6dp"
+            android:background="#F5F5F5"
+            android:drawableEnd="@drawable/eye_password_hide_svgrepo_com"
+            android:hint="Enter Your Password"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:gravity="end"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="Forgot Password?"
+            android:textColor="#639CFF"
+            android:textSize="16sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:id="@+id/loginbtn"
+            android:textSize="16sp"
+            android:letterSpacing="0.15"
+            android:layout_marginTop="40dp"
+            app:backgroundTint="#6C63FF"
+            app:cornerRadius = "10dp"
+            android:textColor="@color/white"
+            android:fontFamily="@font/poppins_medium"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Or continue with"
+            android:textSize="12sp"
+            android:paddingTop="10dp"
+            android:fontFamily="@font/poppins_semibold"
+            android:gravity="center"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:src="@drawable/google_img"/>
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:src="@drawable/facebook_img"/>
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:src="@drawable/apple_img"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="40dp"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins_medium"
+                android:text="Don't have an account? "
+                android:textSize="12sp"/>
+
+            <TextView
+                android:id="@+id/signupbtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:fontFamily="@font/poppins_medium"
+                android:text=" Sign Up"
+                android:textColor="#639CFF"
+                android:textSize="12sp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="28dp"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>

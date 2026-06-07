@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SignUpActivity">
+
+    <View
+        android:layout_width="28dp"
+        android:layout_height="match_parent"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:gravity="left"
+        android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="32sp"
+                android:textColor="#1E1E1E"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Create Account"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="22sp"
+            android:textColor="#8A8A8A"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="Sign up to get started"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="38dp"
+            android:text="Full Name"
+            android:fontFamily="@font/poppins_semibold"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            />
+
+        <EditText
+            android:id="@+id/fullName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="15dp"
+            android:fontFamily="@font/poppins_regular"
+            android:gravity="center_vertical"
+            android:textColor="@color/black"
+            android:layout_marginTop="2dp"
+            android:drawableStart="@drawable/email"
+            android:drawablePadding="6dp"
+            android:background="#F5F5F5"
+            android:hint="Enter your name"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Email"
+            android:fontFamily="@font/poppins_semibold"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            />
+
+        <EditText
+            android:id="@+id/mail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="15dp"
+            android:fontFamily="@font/poppins_regular"
+            android:gravity="center_vertical"
+            android:textColor="@color/black"
+            android:layout_marginTop="2dp"
+            android:drawableStart="@drawable/email"
+            android:drawablePadding="6dp"
+            android:background="#F5F5F5"
+            android:hint="Enter your email"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Password"
+            android:fontFamily="@font/poppins_semibold"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="15dp"
+            android:layout_marginTop="2dp"
+            android:gravity="center_vertical"
+            android:id="@+id/createPass"
+            android:fontFamily="@font/poppins_regular"
+            android:inputType="textPassword"
+            android:textColor="@color/black"
+            android:drawableStart="@drawable/lock"
+            android:drawablePadding="6dp"
+            android:background="#F5F5F5"
+            android:hint="Create Password"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Confirm Password"
+            android:fontFamily="@font/poppins_semibold"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="15dp"
+            android:layout_marginTop="2dp"
+            android:id="@+id/confirmPass"
+            android:gravity="center_vertical"
+            android:inputType="textPassword"
+            android:fontFamily="@font/poppins_regular"
+            android:textColor="@color/black"
+            android:drawableStart="@drawable/lock"
+            android:drawablePadding="6dp"
+            android:background="#F5F5F5"
+            android:hint="Confirm Password"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sign Up"
+            android:textSize="16sp"
+            android:id="@+id/signUpbtn"
+            android:letterSpacing="0.15"
+            android:layout_marginTop="40dp"
+            app:backgroundTint="#6C63FF"
+            app:cornerRadius = "10dp"
+            android:textColor="@color/white"
+            android:fontFamily="@font/poppins_medium"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="40dp"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins_medium"
+                android:text="Already have an account? "
+                android:textSize="12sp"/>
+
+            <TextView
+                android:id="@+id/login"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins_medium"
+                android:text=" Login"
+                android:textColor="#639CFF"
+                android:textSize="12sp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="28dp"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>
